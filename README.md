@@ -1,14 +1,11 @@
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Shiqiang;Frontend+Developer;Ping+Pong+Lover+%F0%9F%8F%93;Swimmer+%F0%9F%8F%8A;Runner+%F0%9F%8F%83" alt="Typing SVG" />
 </div>
-
 <p align="center">
   <samp>
     「 欢迎来到我的小窝」
   </samp>
 </p>
-
----
 
 ## About Me
 
@@ -35,8 +32,6 @@
   </tr>
 </table>
 
----
-
 ## Tech Stack
 
 <p align="center">
@@ -50,22 +45,6 @@
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
 </p>
 
----
-
-## GitHub Stats
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=BI-shi-qiang&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BI-shi-qiang&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<!-- 贡献火焰图 -->
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BI-shi-qiang&theme=tokyonight&hide_border=true&fire=DD2727" alt="Contribution Streak" />
-</div>
-
----
-
 ## Featured Projects
 
 <p align="center">
@@ -73,8 +52,6 @@
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=BI-shi-qiang&repo=BI-shi-qiang&theme=tokyonight&hide_border=true&description_lines_count=2" />
   </a>
 </p>
-
----
 
 ## Connect With Me
 
@@ -86,13 +63,6 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
-
----
-
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=BI-shi-qiang.BI-shi-qiang&left_color=steelblue&right_color=orange" alt="visitors" />
-</p>
-
-<p align="center">
+<p>
   <samp>曾经有一份真诚的爱情摆在我的面前，我没有珍惜，等到失去的时候才追悔莫及，人世间最痛苦的事莫过于此。如果上天能够给我一个再来一次的机会，我会对那个女孩子说三个字：我爱你。如果非要在这份爱上加上一个期限，我希望是一万年。</samp>
 </p>
