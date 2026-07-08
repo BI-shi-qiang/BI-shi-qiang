@@ -4,50 +4,40 @@
 
 <p align="center">
   <samp>
-    「 代码如运动，挥拍要果断，跑步贵坚持，游泳靠节奏 」
+    「 欢迎来到我的小窝」
   </samp>
 </p>
 
 ---
 
-## 🧑‍💻 About Me
-
-```typescript
-const shiqiang: FrontendDev = {
-  pronouns:        "He" | "Him",
-  code:            ["TypeScript", "JavaScript", "HTML", "CSS"],
-  frameworks:      ["React", "Vue", "Next.js", "Tailwind CSS"],
-  tools:           ["VS Code", "Git", "Vite", "Docker"],
-  hobbies:         ["🏓 乒乓球", "🏊 游泳", "🏃 跑步"],
-  currentlyLearning: "Rust 🦀 和 WebAssembly",
-  funFact:         "打乒乓球能连续对拉 50+ 板！🏓",
-};
-```
+## About Me
 
 <table align="center">
   <tr>
-    <td>🏓</td>
     <td><b>乒乓球</b></td>
     <td>——</td>
-    <td>每周必打，正手弧圈 + 反手快撕，享受旋转与速度</td>
+    <td>想攒钱卖一块张本智和alc</td>
   </tr>
   <tr>
-    <td>🏊</td>
     <td><b>游泳</b></td>
     <td>——</td>
-    <td>自由泳 & 蛙泳双修，水下的宁静是最好的放松</td>
+    <td>想在夏天找一片清澈见底的小湖游上一段并拍个视频</td>
   </tr>
   <tr>
-    <td>🏃</td>
     <td><b>跑步</b></td>
     <td>——</td>
-    <td>每周 3 次 5km，配速 5'30"，用脚步丈量城市</td>
+    <td>再跑一遍半马</td>
+  </tr>
+  <tr>
+    <td><b>骑行</b></td>
+    <td>——</td>
+    <td>想攒钱买辆喜德盛AD350或者java御夫座，然后今年国庆骑行海南岛</td>
   </tr>
 </table>
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
@@ -62,7 +52,7 @@ const shiqiang: FrontendDev = {
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=BI-shi-qiang&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
@@ -76,7 +66,7 @@ const shiqiang: FrontendDev = {
 
 ---
 
-## ✨ Featured Projects
+## Featured Projects
 
 <p align="center">
   <a href="https://github.com/BI-shi-qiang?tab=repositories">
@@ -86,7 +76,7 @@ const shiqiang: FrontendDev = {
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://github.com/BI-shi-qiang">
@@ -104,5 +94,5 @@ const shiqiang: FrontendDev = {
 </p>
 
 <p align="center">
-  <samp>🚀 每天写一点代码，每次多拉一板弧圈</samp>
+  <samp>曾经有一份真诚的爱情摆在我的面前，我没有珍惜，等到失去的时候才追悔莫及，人世间最痛苦的事莫过于此。如果上天能够给我一个再来一次的机会，我会对那个女孩子说三个字：我爱你。如果非要在这份爱上加上一个期限，我希望是一万年。</samp>
 </p>
