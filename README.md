@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Shiqiang;Frontend+Developer;Ping+Pong+Lover+%F0%9F%8F%93;Swimmer+%F0%9F%8F%8A;Runner+%F0%9F%8F%83" alt="Typing SVG" />
+  <img src="header-breath.svg" width="100%" alt="Hi 👋 I'm Shiqiang - Frontend Developer" />
 </div>
 <p align="center">
   <samp>
