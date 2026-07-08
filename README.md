@@ -49,4 +49,7 @@
 
 <p>
   <samp>曾经有一份真诚的爱情摆在我的面前，我没有珍惜，等到失去的时候才追悔莫及，人世间最痛苦的事莫过于此。如果上天能够给我一个再来一次的机会，我会对那个女孩子说三个字：我爱你。如果非要在这份爱上加上一个期限，我希望是一万年。</samp>
+    <samp>Once there was a sincere love in front of me, but I didn't cherish it. Only when I lost it did I regret bitterly. Nothing in this world hurts more than this.
+If heaven could grant me one more chance, I would tell that girl three words: I love you.
+If there has to be a time limit for this love, I wish it would be ten thousand years.</samp>
 </p>
