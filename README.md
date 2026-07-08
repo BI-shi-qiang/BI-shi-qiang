@@ -45,24 +45,8 @@
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
 </p>
 
-## Featured Projects
-
-<p align="center">
-  <a href="https://github.com/BI-shi-qiang?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BI-shi-qiang&repo=BI-shi-qiang&theme=tokyonight&hide_border=true&description_lines_count=2" />
-  </a>
-</p>
-
 ## Connect With Me
 
-<p align="center">
-  <a href="https://github.com/BI-shi-qiang">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
 <p>
   <samp>曾经有一份真诚的爱情摆在我的面前，我没有珍惜，等到失去的时候才追悔莫及，人世间最痛苦的事莫过于此。如果上天能够给我一个再来一次的机会，我会对那个女孩子说三个字：我爱你。如果非要在这份爱上加上一个期限，我希望是一万年。</samp>
 </p>
