@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="header-breath.svg" width="100%" alt="Hi 👋 I'm Shiqiang - Frontend Developer" />
+ <samp>
+  Hi 👋 I'm Shiqiang - Frontend Developer
+ </samp>
 </div>
 <p align="center">
   <samp>
@@ -11,9 +13,9 @@
 
 <table align="center">
   <tr>
-    <td><b>乒乓球</b></td>
+    <td><b>乒乓</b></td>
     <td>——</td>
-    <td>想攒钱买一块张本智和alc，再配上红双喜省狂红色+蝴蝶D09C，当然蝴蝶的也可以换成奔腾Ⅱ蓝海棉或者蝴蝶其他系列</td>
+    <td>想攒钱买一块张本智和alc，再配上红双喜省狂红色+奔腾Ⅱ蓝海棉或者蝴蝶其他系列</td>
   </tr>
   <tr>
     <td><b>游泳</b></td>
